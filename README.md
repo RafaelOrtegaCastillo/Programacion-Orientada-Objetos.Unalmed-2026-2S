@@ -36,6 +36,21 @@
   - Ejercicio 8.2: **Notas** (promedio, desviación estándar, mayor y menor de cinco notas).
   - Ejercicio 8.3: **Figuras geométricas** (volumen y superficie de cilindro, esfera y pirámide).
 
+- **[Actividad #4 - individual](https://github.com/RafaelOrtegaCastillo/Programacion-Orientada-Objetos.Unalmed-2026-2S/tree/main/Actividad%234)**
+  Interfaz gráfica con Swing y manejo de archivos. Ejercicios 6.4 a 6.8 del libro *Ejercicios de programación orientada a objetos con Java y UML*:
+  - Ejercicio 6.4: **Bloques try, catch y finally**.
+  - Ejercicio 6.5: **Clase Vendedor** (validación de edad con excepciones).
+  - Ejercicio 6.6: **Cálculos numéricos** (logaritmo neperiano y raíz cuadrada).
+  - Ejercicio 6.7: **Equipo de maratón de programación** (validación de campos).
+  - Ejercicio 6.8: **Lectura de archivos** con flujos de bytes y caracteres.
+
+- **[Actividad #5 - individual](https://github.com/RafaelOrtegaCastillo/Programacion-Orientada-Objetos.Unalmed-2026-2S/tree/main/Actividad%235)**
+  Cuadros de diálogo y gestión de contenido con Swing:
+  - Ejercicio 8.4: **Nómina** (cuadros de diálogo, barra de menús, JTable y guardado en archivo).
+  - Ejercicio 8.5: **Hotel** (ingreso y salida de huéspedes, con distintos layouts).
+
+
+
 ---
 
 ## 🛠️ Lenguaje usado
