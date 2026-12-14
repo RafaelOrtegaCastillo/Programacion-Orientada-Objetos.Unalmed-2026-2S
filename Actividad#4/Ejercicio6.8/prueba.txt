@@ -1,0 +1,3 @@
+Programación Orientada a Objetos
+Línea 2: lectura con BufferedReader
+Fin del archivo de prueba.
